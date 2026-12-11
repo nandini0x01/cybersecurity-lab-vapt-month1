@@ -1,0 +1,1 @@
+Dec 11 17:59:11 kali CybersecurityLab[156485]: Test Security Event generated for lab validation

@@ -1,0 +1,8 @@
+# Nmap 7.991 scan initiated Fri Dec 11 17:10:22 2026 as: /usr/lib/nmap/nmap -sV -sC -oN /home/nandini/Cybersecurity-Lab/Evidence/nmap-local-scan.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0000030s latency).
+All 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec 11 17:10:22 2026 -- 1 IP address (1 host up) scanned in 0.40 seconds
